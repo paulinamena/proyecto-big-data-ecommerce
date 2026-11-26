@@ -244,7 +244,7 @@ Dashboard en **Databricks AI/BI** construido con las consultas de [`dashboard/co
 `docs/dashboard 2.png`
 `docs/dashboard 3.png`
 `docs/dashboard 4.png`
-docs/dashboard 5.png
+`docs/dashboard 5.png`
 ---
 
 ## 7. Integración continua (CI/CD)
