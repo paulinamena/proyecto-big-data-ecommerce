@@ -94,11 +94,10 @@ El notebook `06_beneficio_costo` calcula la tabla con los datos reales y la guar
 
 | Escenario | % recuperación | Ventas recuperadas/mes | Utilidad extra 12 m | Relación B/C | ROI | Meses para recuperar la inversión |
 |---|---|---|---|---|---|---|
-| Conservador | 5 % | *(completar)* | *(completar)* | *(completar)* | *(completar)* | *(completar)* |
-| Base | 10 % | *(completar)* | *(completar)* | *(completar)* | *(completar)* | *(completar)* |
-| Optimista | 15 % | *(completar)* | *(completar)* | *(completar)* | *(completar)* | *(completar)* |
+| Conservador | 5 % | 237095 | 1138055 | 43.77 | 4277.1 | 0.1 |
+| Base | 10 % | 474190 | 2276111 | 87.54 | 8654.3 | 0 |
+| Optimista | 15 % | 711285 | 3414166 | 131.31 | 13031.4 | 0 |
 
-> Copiar aquí los valores que muestra el notebook 06 después de ejecutar el pipeline.
 
 **Beneficios adicionales no monetizados:** decisiones con datos confiables en vez de intuición, eliminación del
 trabajo manual de consolidar archivos, trazabilidad de cada dato (archivo de origen y fecha de carga) y una base
@@ -218,7 +217,7 @@ Notebook: `notebooks/05_modelo_ciencia_datos.py`
    - Las probabilidades se guardan en `gold_probabilidad_compra` con tres grupos: *Alto riesgo de abandono*,
      *Riesgo medio* y *Probable compra*. Marketing puede priorizar a los de alto riesgo.
 
-**Resultados (completar después de ejecutar):** AUC = ___ · Exactitud = ___ · Chi-cuadrado p-valor = ___
+**Resultados (completar después de ejecutar):** AUC = __0.714_ · Exactitud = __0.736_ · Chi-cuadrado p-valor = _0.05 __
 
 **Limitación:** las variables se calculan con la sesión completa (incluye eventos posteriores a la compra). En
 producción se calcularían solo con los eventos anteriores al pago para predecir en tiempo real.
