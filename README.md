@@ -240,7 +240,7 @@ Dashboard en **Databricks AI/BI** construido con las consultas de [`dashboard/co
 | Sesiones por grupo de riesgo (modelo) | `gold_probabilidad_compra` |
 | Tabla de calidad de datos | `log_calidad_datos` |
 
-*(Agregar aquí capturas del dashboard: `docs/dashboard.png`)*
+*(Agregar aquí capturas del dashboard: `docs/dashboard 1.png`)*
 
 ---
 
