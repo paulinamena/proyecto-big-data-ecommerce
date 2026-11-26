@@ -9,8 +9,6 @@
 | **Plataforma** | Databricks Free Edition (Lakehouse, Delta Lake, Unity Catalog, Lakeflow Jobs, MLflow, AI/BI) |
 | **Datos** | Kaggle · [eCommerce Events History in Cosmetics Shop](https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-cosmetics-shop) |
 
-> **Para ejecutar el proyecto paso a paso, ver [`docs/GUIA_PASO_A_PASO.md`](docs/GUIA_PASO_A_PASO.md).**
-
 ---
 
 ## Contenido
